@@ -1,0 +1,3 @@
+google.com, pub-4097556474974359, DIRECT, f08c47fec0942fa0
+google.com, pub-6445234841753687, RESELLER, f08c47fec0942fa0
+aps.amazon.com, 38918095-8e45-4332-88bf-226b3514cb64, DIRECT
